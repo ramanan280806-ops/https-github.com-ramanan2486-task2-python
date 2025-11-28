@@ -1,0 +1,21 @@
+height = float(input("Enter your height in meters: "))
+weight = float(input("Enter your weight in kg: "))
+
+bmi = weight / (height ** 2)
+
+print(f"Your BMI is: {bmi:.2f}")
+
+if bmi < 1.5:
+    print("You are Underweight")
+elif bmi < 2.9:
+    print("You are Normal weight")
+elif bmi < 4.9:
+    print("You are Overweight")
+else:
+    print("You are Obese")
+
+OUTPUT:
+Enter your height in meters: 6
+Enter your weight in kg: 70
+Your BMI is: 1.94
+You are Normal weight
